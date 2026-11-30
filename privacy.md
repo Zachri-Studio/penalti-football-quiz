@@ -1,6 +1,6 @@
 # Penalti: Football Quiz — Privacy Policy
 
-**Effective date:** 25 October 2026
+**Effective date:** 1 December 2026
 
 Penalti: Football Quiz ("Penalti", "the app") is made by Zachri Studio ("we", "us"). This policy explains what information the app uses, why, and the choices you have. We have kept the app as private as we can: there are no accounts and no sign-in, and we do not run our own servers.
 
@@ -9,7 +9,7 @@ Penalti: Football Quiz ("Penalti", "the app") is made by Zachri Studio ("we", "u
 - Your game progress and settings stay **on your phone**.
 - To improve the game, the app sends **anonymous usage statistics** (Google Analytics for Firebase): which modes and items get used, how penalties go, device model and iOS version. Never your name or anything you type. You can switch it off in Settings.
 - We don't ask for your name, email, location, contacts, photos, camera or microphone.
-- The app shows an **optional ad** only when you choose to retake a penalty. Those ads come from **Google AdMob**, which processes some device data to show, measure and protect ads, as described below.
+- The app shows an **optional ad** only when you choose to retake a penalty. Those ads are served through **Unity LevelPlay**, which picks the ad from Unity's own ad networks (ironSource Ads, Unity Ads) and partner ad networks, and processes some device data to show, measure and protect ads, as described below.
 - You decide about ad personalisation: through Google's consent form (in the EEA, UK and Switzerland) and Apple's "Allow tracking" prompt.
 
 ## Information stored on your device
@@ -36,20 +36,22 @@ It does not collect your name, email, contacts, precise location or anything you
 
 **Your choices:** in the EEA, UK and Switzerland, usage statistics follow your answer in Google's consent form (the "store and/or access information on a device" choice), so nothing is collected if you don't consent. Everywhere, you can switch statistics off at any time in **Settings → Share usage data**.
 
-## Advertising (Google AdMob)
+## Advertising (Unity LevelPlay)
 
-When you tap **"Retake the penalty · short ad"**, the app shows a rewarded video ad served by Google AdMob, a service of Google Ireland Limited / Google LLC. To deliver ads, the Google Mobile Ads SDK in the app may collect and process:
+When you tap **"Retake the penalty · short ad"**, the app shows a rewarded video ad served through Unity LevelPlay, a service of Unity Technologies (ironSource Mobile Ltd.). LevelPlay runs a quick auction between Unity's own ad networks (ironSource Ads and Unity Ads) and any partner ad networks enabled for Penalti, and shows the winning ad. To deliver ads, the LevelPlay SDK in the app, and the networks taking part, may collect and process:
 
 - device and app information: device model, operating system version, app version, language, approximate region derived from your IP address;
 - your IP address;
-- advertising identifiers: Apple's Identifier for Advertisers (IDFA), **only if you allow tracking** in Apple's prompt; otherwise it is not available to the app or to Google;
+- advertising identifiers: Apple's Identifier for Advertisers (IDFA), **only if you allow tracking** in Apple's prompt; otherwise it is not available to the app or to any ad network;
 - ad interaction data: whether an ad loaded, was viewed or tapped, and diagnostics;
 - signals used to prevent fraud and abuse.
 
-Google uses this information to show ads, measure them, prevent fraud and, where you have agreed, personalise them. Google's own policy applies to that processing:
+Unity and the networks taking part use this information to show ads, measure them, prevent fraud and, where you have agreed, personalise them. Their own policies apply to that processing:
 
-- How Google uses information from apps that use its services: https://policies.google.com/technologies/partner-sites
-- Google Privacy Policy: https://policies.google.com/privacy
+- Unity's privacy policy for players and app users: https://unity.com/legal/game-player-and-app-user-privacy-policy
+- Unity Privacy Policy: https://unity.com/legal/privacy-policy
+
+The consent form below is provided by Google (Google's User Messaging Platform); Google's Privacy Policy applies to it: https://policies.google.com/privacy
 
 **Your choices about ads**
 
@@ -70,11 +72,11 @@ Penalti is a general-audience game and is not directed at children under 13, or 
 
 ## Data retention and deletion
 
-We don't hold any of your data on our own servers. Information on your device stays until you delete the app. Usage statistics are kept by Google Analytics for up to 14 months. For data processed by Google for advertising, see Google's policies above; you can also reset your device's advertising identifier or turn tracking off in iOS Settings.
+We don't hold any of your data on our own servers. Information on your device stays until you delete the app. Usage statistics are kept by Google Analytics for up to 14 months. For data processed by Unity and the ad networks for advertising, see their policies above; you can also reset your device's advertising identifier or turn tracking off in iOS Settings.
 
 ## Your rights
 
-Depending on where you live, including under the GDPR, you may have the right to access, correct, delete or port your personal data, to object to or restrict its processing, to withdraw consent, and to complain to a data protection authority. In Greece, that is the Hellenic Data Protection Authority (www.dpa.gr). Because we don't receive your data, most requests are best handled by deleting the app, changing your ad choices, or contacting Google. We are glad to help either way.
+Depending on where you live, including under the GDPR, you may have the right to access, correct, delete or port your personal data, to object to or restrict its processing, to withdraw consent, and to complain to a data protection authority. In Greece, that is the Hellenic Data Protection Authority (www.dpa.gr). Because we don't receive your data, most requests are best handled by deleting the app, changing your ad choices, or contacting Unity or Google. We are glad to help either way.
 
 ## Changes to this policy
 
