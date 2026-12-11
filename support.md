@@ -36,4 +36,4 @@ Yes. Your progress is stored only on your iPhone; we don't have accounts or a co
 
 ## Privacy
 
-Read our privacy policy: https://zachristudio.github.io/penalti-football-quiz/privacy
+Read our privacy policy: https://zachri-studio.github.io/penalti-football-quiz/privacy
